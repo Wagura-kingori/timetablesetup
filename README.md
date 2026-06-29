@@ -44,7 +44,7 @@ A modern Next.js 15 frontend for school timetable management, integrated with a 
 
 ## 🔗 Backend Requirements
 
-This frontend is part of the **Scholaris** school management system. It requires:
+This frontend is part of the **KingdomNexus** school management system. It requires:
 
 | Service | Default URL / Port | Purpose |
 |---|---|---|
@@ -52,7 +52,8 @@ This frontend is part of the **Scholaris** school management system. It requires
 | Redis / Memurai | `localhost:6379` | Celery broker for timetable tasks |
 | PostgreSQL | `localhost:5432` | Primary database |
 
-## 🔐 Authentication
+## 🔐 
+
 
 Authentication uses **JWT tokens** via the Django backend:
 
